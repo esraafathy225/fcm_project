@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "473265612449",
+    "project_id": "fcmproject-18dac",
+    "storage_bucket": "fcmproject-18dac.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:473265612449:android:e062269b6ffc797c9272e0",
+        "android_client_info": {
+          "package_name": "com.example.untitled33"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB7yrXzRzM1SjPrAmFU4w-Jnb-YrMfrN1c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
